@@ -12,5 +12,5 @@ Touch GPT 是原生 macOS 小工具。改动应易读，并控制后台工作量
 Use the existing Objective-C/AppKit code and cached drawing paths. Avoid adding a web runtime, continuous screen capture or frequent polling for work that can be triggered by an event.
 优先沿用 Objective-C/AppKit 与缓存绘制；能够由事件触发的工作，不引入网页运行时、持续截屏或高频轮询。
 
-Original contributions are submitted under [MIT](LICENSE). Third-party names and artwork remain subject to [their own terms](THIRD_PARTY_NOTICES.md).
-原创贡献采用 MIT 许可；第三方名称和图像遵循各自条款。
+Original contributions are submitted under [MITNC-1.0](LICENSE). Third-party names and artwork remain subject to [their own terms](THIRD_PARTY_NOTICES.md).
+原创贡献采用 MITNC-1.0 许可。第三方名称和图像遵循各自条款。

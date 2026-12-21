@@ -149,4 +149,4 @@ Touch GPT 没有独立云服务或遥测。它通过当前用户的本机 socket
 
 ## 许可与第三方标志
 
-项目原创代码与图标采用 [MIT License](LICENSE)。当前项目名仍使用 GPT；公开分发前请核对名称的使用条件，详见[第三方说明](THIRD_PARTY_NOTICES.md)。
+项目原创代码、文档与图标采用 [MITNC-1.0（MIT + No Claude）](LICENSE)。该源码可用许可按第 2 节排除 Anthropic 及相关方。此前按 MIT 发布的内容仍适用已授予的 MIT 许可。当前项目名仍使用 GPT；公开分发前请核对名称的使用条件，详见[第三方说明](THIRD_PARTY_NOTICES.md)。
