@@ -150,4 +150,4 @@ Quota queries reuse the existing Codex sign-in. Codex's own network activity is 
 
 ## License and third-party marks
 
-The original code and artwork are released under the [MIT License](LICENSE). The current project name still uses GPT; review the naming conditions before public distribution. See [Third-party notices](THIRD_PARTY_NOTICES.md).
+The original code, documentation, and artwork are released under [MITNC-1.0 (MIT + No Claude)](LICENSE), a source-available license that excludes Anthropic and related parties as defined in Section 2. Existing MIT grants continue to apply to material already released under them. The current project name still uses GPT; review the naming conditions before public distribution. See [Third-party notices](THIRD_PARTY_NOTICES.md).
